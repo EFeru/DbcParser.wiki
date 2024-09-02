@@ -1,6 +1,6 @@
 Welcome to the DbcParser wiki!
 
-This library provides to different tools.
+This library provides two different tools.
 
 # The dbc
 
